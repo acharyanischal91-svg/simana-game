@@ -5,6 +5,7 @@ A 3D open-world story game that runs in the browser, set in a life-size copy of 
 - About 16,800 buildings and 260 km of roads placed from the real map
 - Five story missions, with a choice at the end that changes how the town treats you
 - 36 story characters, plus locals who live around wherever you are. They have needs, jobs, friends, memories and gossip
+- Online play: see friends in the same streets, ride in each other's vehicles, chat and race
 - Motorbikes, cars, e-rickshaws, trucks, buses, police and cows
 
 ## Run it
@@ -26,9 +27,19 @@ It needs a browser with WebGL2.
 | Talk, ride, start a mission | Big round button | E |
 | Punch or honk | Punch / Horn | Space |
 | Run or brake | Run / Brake | Shift |
-| People, map and help | Phone button | P |
+| People, map, online and help | Phone button | P |
+| Chat (online) | Chat button | T |
 
 Progress is saved in the browser on the device you play on.
+
+## Playing online
+
+Open the phone and choose **Online**, pick a name, then press Join. Players who are near each other share the same traffic and people. Each player keeps their own money, story and police trouble.
+
+There are two ways to connect, and the game picks the right one by itself:
+
+- **On claude.ai:** friends need an invitation to the game and a Claude account. An optional room code keeps a group separate.
+- **Anywhere else, such as GitHub Pages:** everyone opens the same link and types the same room code. Browsers then connect directly to each other through the free PeerJS service. Players in a room can see each other's internet address, so share codes only with people you know.
 
 ## Files
 
