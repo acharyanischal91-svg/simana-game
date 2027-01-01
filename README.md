@@ -5,6 +5,7 @@ A 3D open-world story game that runs in the browser, set in a life-size copy of 
 - About 16,800 buildings and 260 km of roads placed from the real map
 - Five story missions, with a choice at the end that changes how the town treats you
 - 36 story characters, plus locals who live around wherever you are. They have needs, jobs, friends, memories and gossip
+- About 11,000 shopfronts with their own keeper, goods and opening hours, plus a Bhatbhateni supermarket and Nischal Pharmacy you can walk into
 - Online play: see friends in the same streets, ride in each other's vehicles, chat and race
 - Motorbikes, cars, e-rickshaws, trucks, buses, police and cows
 
@@ -27,8 +28,16 @@ It needs a browser with WebGL2.
 | Talk, ride, start a mission | Big round button | E |
 | Punch or honk | Punch / Horn | Space |
 | Run or brake | Run / Brake | Shift |
-| People, map, online and help | Phone button | P |
+| People, bag, map, online and help | Phone button | P |
 | Chat (online) | Chat button | T |
+
+## Shops
+
+Stand in front of an open shop and press the big button. Food heals you, gifts win people over, and workshops repair, tune and paint your vehicle. Ask for a better price once a day, and come back often for a regular's discount. Steal, and the keeper remembers you. What you carry is on the phone's **Bag** page.
+
+At Bhatbhateni, go through the gate, fill a basket from the shelves and pay at the till.
+
+## Saving
 
 Progress is saved in the browser on the device you play on.
 
@@ -50,4 +59,4 @@ There are two ways to connect, and the game picks the right one by itself:
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/). `data.json` is derived from OpenStreetMap and is shared under the same licence. Please keep the credit shown on the title screen and the map.
 
-The story and characters are fictional. Building heights, colours and most shop names are invented. Bhatbhateni and Nischal Pharmacy are real businesses shown as landmarks, and neither is affiliated with this game.
+The story and characters are fictional. Building heights, colours and most shop names are invented. The two storefronts below are modelled by eye from street views. Bhatbhateni and Nischal Pharmacy are real businesses shown as landmarks, and neither is affiliated with this game.
