@@ -9,7 +9,10 @@ A 3D open-world story game that runs in the browser, set in a life-size copy of 
 - 36 story characters, plus locals who live around wherever you are. They have needs, jobs, friends, memories and gossip
 - About 11,000 shopfronts with their own keeper, goods and opening hours, plus a Bhatbhateni supermarket and Nischal Pharmacy you can walk into
 - Online play: see friends in the same streets, ride in each other's vehicles, chat and race
-- Motorbikes, cars, e-rickshaws, trucks, buses, police and cows
+- Living streets: worn roads and puddles, shop clutter, dogs, pigeons, litter that swirls as you pass, and a full day and night
+- Courier runs between shops, street sprints and foot races, with your best times saved
+- Sound made in the browser: a city bed, shop sounds, and footsteps that change with the ground
+- Motorbikes, scooters, cars, vans, e-rickshaws, trucks, buses, police and cows
 
 ## Run it
 
@@ -38,6 +41,10 @@ It needs a browser with WebGL2.
 Stand in front of an open shop and press the big button. Food heals you, gifts win people over, and workshops repair, tune and paint your vehicle. Ask for a better price once a day, and come back often for a regular's discount. Steal, and the keeper remembers you. What you carry is on the phone's **Bag** page.
 
 At Bhatbhateni, go through the gate, fill a basket from the shelves and pay at the till.
+
+## Sound and graphics
+
+Open the phone and choose **Help** to turn the sound off or switch graphics to light. Light mode suits older phones. In full mode the game also lowers its own quality if it runs slowly.
 
 ## Saving
 
