@@ -1,5 +1,7 @@
 # Simana (सिमाना): Bhairahawa stories
 
+**[Play it in your browser](https://acharyanischal91-svg.github.io/simana-game/)**, on a phone or a computer. The link always runs the newest version on the `main` branch.
+
 A 3D open-world story game that runs in the browser, set in a life-size copy of Bhairahawa (Siddharthanagar), Nepal. You play Sujal, who comes home from Qatar to find that a man called Seth has taken his father's grain shop.
 
 - About 16,800 buildings and 260 km of roads placed from the real map
@@ -15,7 +17,7 @@ The game loads its map from `data.json`, so opening `index.html` by double-click
 
 - **VS Code:** install the Live Server extension, right-click `index.html` and choose "Open with Live Server"
 - **Terminal:** run `python -m http.server 8000` in this folder, then open http://localhost:8000
-- **GitHub Pages:** in the repository's settings, turn on Pages for the `main` branch
+- **GitHub Pages:** in your copy's settings, turn on Pages for the `main` branch
 
 It needs a browser with WebGL2.
 
