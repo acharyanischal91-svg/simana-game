@@ -11,16 +11,21 @@ A 3D open-world story game that runs in the browser, set in a life-size copy of 
 - About 20,000 shopfronts with their own keeper, goods and opening hours, plus a Bhatbhateni supermarket and Nischal Pharmacy you can walk into
 - People with their own build, clothes, face and way of walking. They wait at kerbs, step around you, look up as you pass, stand talking in twos and threes, and complain when you run into them
 - An endless hill country north of town: the Siddhartha Highway climbs past a lake, villages and forests up to the snow, and never runs out
+- Real body models for everyone in the street, moving with recorded human movement: walking, running, waiting, talking, sitting, getting in and out
+- Buildings with set-in windows, grilles, rooms behind the glass, balconies, sunshades, shutters, water tanks, pipes and weathering
+- Motorbikes that lean, cars that roll and dip on their springs, a handbrake, lamps, indicators and passengers, at believable speeds
 - Riders who really hold the handlebars, steer with them, and put a foot down when they stop
-- Car paint with a clear coat, chrome, leather seats behind see-through glass, photographed road, wall, soil, rock and cloth surfaces, and trees made of leaves
-- Evening skies worked out from how sunlight scatters in the air, with clouds you can see the light move through
-- Street talk in Nepali, with the English underneath, and a namaste or a sorry when you owe one
+- Third-person and first-person views, on foot and at the wheel
+- A smartphone held in the hand, with a map, GPS, contacts, people, bag, online play and settings
+- Cows, buffaloes, goats and dogs at their true size
+- Skies worked out from how sunlight scatters in the air, with clouds you can see the light move through
+- Street talk in a recorded Nepali voice, with the English underneath, and a namaste or a sorry when you owe one
 - Jump, climb walls and cars, and run across the rooftops of the bazaar
 - Online play: see friends in the same streets, ride in each other's vehicles, chat and race
 - Living streets: worn roads, puddles that mirror the town, rain showers and umbrellas, shop clutter, dogs, pigeons, litter that swirls as you pass, and a full day and night
 - Courier runs between shops, street sprints and foot races, with your best times saved
-- Recorded engines, skids, knocks and footsteps, with the rest of the town's sound made in the browser
-- Motorbikes, scooters, cars, vans, e-rickshaws, trucks, buses, police and cows
+- Engines, horns, skids, knocks, footsteps, bells, dogs and the hum of the bazaar, heard from where they happen
+- Motorbikes, scooters, hatchbacks, SUVs, vans, microbuses, e-rickshaws, trucks and buses
 
 ## Run it
 
@@ -34,17 +39,23 @@ It needs a browser with WebGL2.
 
 ## Controls
 
-| | Phone | Keyboard |
+You walk unless you hold Run.
+
+| | Phone | Keyboard and mouse |
 |---|---|---|
-| Move or drive | Drag on the left side | WASD or arrow keys |
-| Look around | Drag on the right side | Drag the mouse |
-| Talk, ride, start a mission | Big round button | E |
+| Move or drive | Drag on the left side | W A S D or the arrow keys |
+| Look around | Drag on the right side | Move the mouse. Click the game once to start, Esc to let go |
+| Run | Run | Shift |
 | Jump or climb | Jump | Space |
+| Get in, get out, talk, use | Big round button | E |
+| Handbrake | Brake | Space, while driving |
+| First or third person | Eye button | V |
+| Smartphone | Phone button | P |
+| Full map | Tap the small map | M |
+| Pause | Pause button | Esc |
+| Horn | Horn | H |
 | Punch | Punch | F |
-| Honk | Horn | Space, while driving |
 | Namaste, or sorry to someone you bumped | Big round button after a bump | N |
-| Run or brake | Run / Brake | Shift |
-| People, bag, map, online and help | Phone button | P |
 | Chat (online) | Chat button | T |
 
 ## Jumping and climbing
@@ -92,9 +103,9 @@ At Bhatbhateni, go through the gate, fill a basket from the shelves and pay at t
 
 ## Sound and graphics
 
-People speak through your device's own Nepali voice, or its Hindi voice if there is no Nepali one. If it has neither, the game sounds the words out with a simple built-in voice. Voices can be turned off on their own.
+The voices were recorded beforehand with a neural Nepali voice and come with the game, so they sound the same on every device and nothing is sent anywhere. At most two people speak at once, and each is heard from where they stand.
 
-Open the phone and choose **Help** to turn the sound off or switch graphics to light. Light mode suits older phones. In full mode the game also lowers its own quality, one step at a time, if it runs slowly.
+Open **Settings** from the main menu, the pause menu or the phone to change the sound, voices, picture quality, mouse speed, shadows and view. Light picture quality suits older phones. On Auto, the game also lowers its own quality, one step at a time, if it runs slowly.
 
 ### Adding your own sounds
 
@@ -106,12 +117,18 @@ Progress is saved in the browser on the device you play on.
 
 ## Playing online
 
-Open the phone and choose **Online**, pick a name, then press Join. Players who are near each other share the same traffic and people. Each player keeps their own money, story and police trouble.
+Choose **Multiplayer** on the main menu. Type your name, pick a character, then either create a room or join one:
+
+1. **Create a room** gives you a five-letter code. Send it to your friends.
+2. **Join a room** asks for that code.
+3. Everyone meets in the waiting room, then enters the town when they like.
+
+You see each other walk, run, ride and drive, and you can chat, share a vehicle, race or send money. Players who are near each other share the same traffic and people. Each player keeps their own money, story and police trouble.
 
 There are two ways to connect, and the game picks the right one by itself:
 
-- **On claude.ai:** friends need an invitation to the game and a Claude account. An optional room code keeps a group separate.
-- **Anywhere else, such as GitHub Pages:** everyone opens the same link and types the same room code. Browsers then connect directly to each other through the free PeerJS service. Players in a room can see each other's internet address, so share codes only with people you know.
+- **On claude.ai:** friends need an invitation to the game and a Claude account. There is also an open town that needs no code.
+- **Anywhere else, such as GitHub Pages:** everyone opens the same link and uses the same room code. Browsers then connect directly to each other through the free PeerJS service. Players in a room can see each other's internet address, so share codes only with people you know.
 
 ## Tuning the crowd
 
@@ -121,8 +138,10 @@ Search `index.html` for `const CROWD`. The numbers there set how the street feel
 
 - `index.html`: the whole game, including the code, 3D engine, story and styles
 - `data.json`: the map data, covering streets, building outlines, rivers and land use
-- `img/`: the photographed surfaces, colour in one picture, bumps and roughness in the other
-- `sounds/`: the recordings and the list that names them
+- `models/`: people, vehicles and animals
+- `people/`: skin and clothes for the people and animals
+- `img/`: the photographed surfaces, the menu picture and the character portraits
+- `sounds/`: the recordings, the Nepali voices and the lists that name them
 
 ## Credits
 
@@ -135,9 +154,17 @@ The town is built from open map data, the same data as the "Bhairahawa in 3D" ma
 | Building heights | Google Open Buildings 2.5D Temporal (CC BY 4.0). About three in four are measured, the rest are estimated from similar houses nearby |
 | Names of places | OpenStreetMap, and Meta (CDLA Permissive 2.0) and Foursquare (Apache 2.0) through the [Overture Maps Foundation](https://overturemaps.org) |
 
-`data.json` is derived from these and is shared under the Open Database License. Please keep the credit shown on the title screen, the map and the help page.
+`data.json` is derived from these and is shared under the Open Database License. Please keep the credit shown on the title screen, the map and the About page.
 
-The people, buildings, vehicles, plants and sky are made by the game's own code. The surfaces and recordings come from these sources, and were resized, recoloured and packed together for the game:
+The buildings, plants, water and sky are made by the game's own code. Models and voices come from these sources and were simplified, recoloured and packed for the game:
+
+| | Source |
+|---|---|
+| People, their recorded movement, and animals | [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence |
+| Vehicles, except the e-rickshaw | "[Asia 3D Assets](https://github.com/PandhuWibowo/asia-3d-assets)" by Pandhu Wibowo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nepali voices | Made with [Piper](https://github.com/rhasspy/piper) and its ne_NP Google voice, trained on [OpenSLR 43](https://openslr.org/43/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The recordings in `sounds/voice-*.mp3` are shared under the same licence |
+
+The surfaces and recordings come from these sources, and were resized, recoloured and packed together for the game:
 
 - Grass, rock, boulders, leaf litter, sand and stone: [ambientCG](https://ambientcg.com), CC0
 - Asphalt: [Poly Haven](https://polyhaven.com), CC0
@@ -145,6 +172,6 @@ The people, buildings, vehicles, plants and sky are made by the game's own code.
 - Cloth: the Toy Car model in the [Khronos glTF sample assets](https://github.com/KhronosGroup/glTF-Sample-Assets), CC0
 - Leather: the Sheen Wood Leather Sofa model in the same collection, © 2024 Darmstadt Graphics Group GmbH, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), based on a Poly Haven model (CC0). Changed: resized, and bumps strengthened
 - Brick: [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX), [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Changed: resized and coloured
-- Engines, knock, footsteps and outdoor air: [Kenney](https://kenney.nl) starter kits, CC0. Skid: [Landeplage](https://github.com/Landeplage), CC0
+- Engines, knock, footsteps and outdoor air: [Kenney](https://kenney.nl) starter kits, CC0. Horns, bells, shutters, dogs, the rickshaw's motor and the bazaar crowd were made for this game. Skid: [Landeplage](https://github.com/Landeplage), CC0
 
 The story and characters are fictional, and so are the hill villages and lakes. The story's own places, such as Seth Traders, Raju Garage and Maya's Chiya, are made up and never stand on a building that has a real business in it. Every other name on a board comes from the map data and may be out of date. The storefronts themselves are drawn by the game. Bhatbhateni and Nischal Pharmacy are modelled by eye from street views. None of the businesses shown is affiliated with this game.

@@ -4,5 +4,12 @@
  "skid": "skid.mp3",
  "hit": "hit.mp3",
  "steps": "steps.mp3",
- "air": "air.mp3"
+ "air": "air.mp3",
+ "horn": "horn.mp3",
+ "bighorn": "bighorn.mp3",
+ "bell": "bell.mp3",
+ "shutter": "shutter.mp3",
+ "dog": "dog.mp3",
+ "tempo": "tempo.mp3",
+ "crowd": "crowd.mp3"
 }
