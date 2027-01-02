@@ -4,10 +4,11 @@
 
 A 3D open-world story game that runs in the browser, set in a life-size copy of Bhairahawa (Siddharthanagar), Nepal. You play Sujal, who comes home from Qatar to find that a man called Seth has taken his father's grain shop.
 
-- About 16,800 buildings and 260 km of roads placed from the real map
+- About 38,500 buildings standing on their real outlines, at their measured heights, along 470 km of real roads, lanes and footpaths
+- About 3,600 real shops, banks, schools, clinics, hotels and temples with their own names over the door
 - Five story missions, with a choice at the end that changes how the town treats you
 - 36 story characters, plus locals who live around wherever you are. They have needs, jobs, friends, memories and gossip
-- About 11,000 shopfronts with their own keeper, goods and opening hours, plus a Bhatbhateni supermarket and Nischal Pharmacy you can walk into
+- About 20,000 shopfronts with their own keeper, goods and opening hours, plus a Bhatbhateni supermarket and Nischal Pharmacy you can walk into
 - People with their own build, clothes, face and way of walking. They wait at kerbs, step around you, look up as you pass, stand talking in twos and threes, and complain when you run into them
 - An endless hill country north of town: the Siddhartha Highway climbs past a lake, villages and forests up to the snow, and never runs out
 - Riders who really hold the handlebars, steer with them, and put a foot down when they stop
@@ -83,7 +84,9 @@ Ride north from Buddha Chowk on the Siddhartha Highway and keep going, or take a
 
 ## Shops
 
-Stand in front of an open shop and press the big button. Food heals you, gifts win people over, and workshops repair, tune and paint your vehicle. Ask for a better price once a day, and come back often for a regular's discount. Steal, and the keeper remembers you. What you carry is on the phone's **Bag** page.
+Stand in front of an open shop and press the big button. Food heals you, gifts win people over, and workshops repair, tune and paint your vehicle. Ask for a better price once a day, and come back often for a regular's discount.
+
+Boards with a name of their own belong to real places. Their goods, prices, hours and keepers are made up, and there is no stealing or fighting in them. Every other front just says what it sells. Steal there, and the keeper remembers you. What you carry is on the phone's **Bag** page.
 
 At Bhatbhateni, go through the gate, fill a basket from the shelves and pay at the till.
 
@@ -123,7 +126,16 @@ Search `index.html` for `const CROWD`. The numbers there set how the street feel
 
 ## Credits
 
-Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/). `data.json` is derived from OpenStreetMap and is shared under the same licence. Please keep the credit shown on the title screen and the map.
+The town is built from open map data, the same data as the "Bhairahawa in 3D" map:
+
+| | Source |
+|---|---|
+| Roads, land and water | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [Open Database License](https://opendatacommons.org/licenses/odbl/) |
+| Building outlines | OpenStreetMap, [Google Open Buildings](https://sites.research.google/gr/open-buildings/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and Microsoft building footprints (ODbL) |
+| Building heights | Google Open Buildings 2.5D Temporal (CC BY 4.0). About three in four are measured, the rest are estimated from similar houses nearby |
+| Names of places | OpenStreetMap, and Meta (CDLA Permissive 2.0) and Foursquare (Apache 2.0) through the [Overture Maps Foundation](https://overturemaps.org) |
+
+`data.json` is derived from these and is shared under the Open Database License. Please keep the credit shown on the title screen, the map and the help page.
 
 The people, buildings, vehicles, plants and sky are made by the game's own code. The surfaces and recordings come from these sources, and were resized, recoloured and packed together for the game:
 
@@ -135,4 +147,4 @@ The people, buildings, vehicles, plants and sky are made by the game's own code.
 - Brick: [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX), [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Changed: resized and coloured
 - Engines, knock, footsteps and outdoor air: [Kenney](https://kenney.nl) starter kits, CC0. Skid: [Landeplage](https://github.com/Landeplage), CC0
 
-The story and characters are fictional, and so are the hill villages and lakes. Building heights, colours and most shop names are invented. The two storefronts below are modelled by eye from street views. Bhatbhateni and Nischal Pharmacy are real businesses shown as landmarks, and neither is affiliated with this game.
+The story and characters are fictional, and so are the hill villages and lakes. The story's own places, such as Seth Traders, Raju Garage and Maya's Chiya, are made up and never stand on a building that has a real business in it. Every other name on a board comes from the map data and may be out of date. The storefronts themselves are drawn by the game. Bhatbhateni and Nischal Pharmacy are modelled by eye from street views. None of the businesses shown is affiliated with this game.
